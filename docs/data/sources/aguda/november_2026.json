@@ -1,0 +1,1046 @@
+{
+  "file": "november_2026.pdf",
+  "url": "https://www.ayby.org/uploads/6/9/1/7/6917229/november_2026.pdf",
+  "sha256": "1e18cb4b7dfa349e3f95cb97d408a1dbac4924e31a9708ae93f75caea3353f9a",
+  "fetched": "2026-11-02T01:30:07+00:00",
+  "month": "2026-11",
+  "legend": [],
+  "notes": [],
+  "days": [
+    {
+      "date": "2026-11-01",
+      "hebrew_date": "21 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:50, 8:40",
+          "bold": true
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:03 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "9:55 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": true
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "hebrew_date": "22 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "hebrew_date": "23 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "hebrew_date": "24 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "hebrew_date": "25 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:30 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "hebrew_date": "26 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:28 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "hebrew_date": "27 חשון",
+      "titles": [
+        "חיי שרה"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:25",
+          "bold": true
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:07 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "9:58 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 3:00, 4:10",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:25, 5:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:35 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "hebrew_date": "28 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:50, 8:40",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "hebrew_date": "29 חשון",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "hebrew_date": "30 חשון",
+      "titles": [
+        "ראש חודש כסלו"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:15, 7:00, 7:15, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "hebrew_date": "1 כסלו",
+      "titles": [
+        "ראש חודש כסלו"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:15, 7:00, 7:15, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "hebrew_date": "2 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:25 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "hebrew_date": "3 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:21 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "hebrew_date": "4 כסלו",
+      "titles": [
+        "תולדות"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:11 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:01 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:11 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 2:55, 4:05 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:20, 5:05 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:28 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "hebrew_date": "5 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:50, 8:45",
+          "bold": true
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "hebrew_date": "6 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "hebrew_date": "7 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "hebrew_date": "8 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "hebrew_date": "9 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:20 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "hebrew_date": "10 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:16 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "hebrew_date": "11 כסלו",
+      "titles": [
+        "ויצא"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:16 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:05 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:13 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 2:50, 4:00 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:15, 5:00 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:23 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "hebrew_date": "12 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:50, 8:50",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "hebrew_date": "13 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "hebrew_date": "14 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "hebrew_date": "15 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "hebrew_date": "16 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "LEGAL HOLIDAY",
+          "time": "",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:50, 8:50",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "hebrew_date": "17 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:12 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "hebrew_date": "18 כסלו",
+      "titles": [
+        "וישלח"
+      ],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:21 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:09 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 2:45, 3:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:10, 4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:20 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "hebrew_date": "19 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "7:00, 7:50, 8:50",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "hebrew_date": "20 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "hebrew_date": "21 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "hebrew_date": "22 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "hebrew_date": "23 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:20, 7:00, 7:20, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "12:45, 1:40 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha/Ma'ariv",
+          "time": "4:10 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "8:15, 9:15, 10:00, 10:45",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "hebrew_date": "24 כסלו",
+      "titles": [],
+      "items": [
+        {
+          "label": "Shacharis",
+          "time": "6:25, 7:00, 7:30, 8:15",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:40, 3:15 pm",
+          "bold": false
+        },
+        {
+          "label": "Hadlakas Haneiros/Mincha",
+          "time": "4:10 pm",
+          "bold": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "hebrew_date": "25 כסלו",
+      "titles": [
+        "וישב",
+        "(ותן טל ומטר לברכה)"
+      ],
+      "items": [
+        {
+          "label": "FIRST DAY CHANUKAH",
+          "time": "",
+          "bold": false
+        },
+        {
+          "label": "Shacharis",
+          "time": "7:15, 8:30",
+          "bold": false
+        },
+        {
+          "label": "Zman Krias Shma",
+          "time": "9:26 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Tefillah",
+          "time": "10:13 am",
+          "bold": false
+        },
+        {
+          "label": "Zman Mincha Gedola",
+          "time": "12:18 pm",
+          "bold": false
+        },
+        {
+          "label": "Mincha",
+          "time": "1:45, 2:45, 3:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Shiur",
+          "time": "3:10, 4:55 pm",
+          "bold": false
+        },
+        {
+          "label": "Ma'ariv",
+          "time": "5:18 pm",
+          "bold": false
+        }
+      ]
+    }
+  ]
+}
