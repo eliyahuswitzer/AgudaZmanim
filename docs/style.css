@@ -149,6 +149,12 @@ main {
   color: var(--time);
 }
 
+/* Each time opens Google Calendar with the event filled in */
+.time-link {
+  text-decoration: underline dotted;
+  text-underline-offset: 4px;
+}
+
 /* Lines with no time, like "Tashlich" or "LEGAL HOLIDAY" */
 .times .note {
   grid-column: 1 / -1;

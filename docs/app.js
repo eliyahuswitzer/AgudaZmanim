@@ -80,7 +80,65 @@ function renderPicker() {
   }
 }
 
-function renderShulTimes(day, showName, shul) {
+// A bare "7:00" could be morning or evening. Use the am/pm printed after it when
+// there is one; otherwise go by the tefillah (Shacharis is morning, Mincha evening).
+const MORNING_LABELS = /shacharis|slichos|selichos|talis|sunrise|krias shma|tefillah|hashachar|yichud|vasikin|fast begins/i;
+const EVENT_MINUTES = 30;
+
+function to24Hour(hour, label, suffix) {
+  const morning = suffix ? suffix === "am" : MORNING_LABELS.test(label);
+  if (morning) return hour === 12 ? 0 : hour;  // Slichos at 12:50 is just after midnight
+  return hour === 12 ? 12 : hour + 12;
+}
+
+// Date -> "20261115T190000", the format Google Calendar links use.
+function calendarStamp(date) {
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${date.getFullYear()}${pad(date.getMonth() + 1)}${pad(date.getDate())}`
+    + `T${pad(date.getHours())}${pad(date.getMinutes())}00`;
+}
+
+// Google Calendar's "new event" page, filled in. Nothing is saved until you press Save there.
+function calendarLink(dateIso, hour, minute, item, timeText, shul, data) {
+  const start = parseDate(dateIso);
+  start.setHours(hour, minute);
+  const end = new Date(start);
+  end.setMinutes(end.getMinutes() + EVENT_MINUTES);
+
+  const details = [`${item.label} ${timeText}, from the ${data.name} calendar.`];
+  if (/[*♦]/.test(timeText)) details.push("", ...data.legend);  // what the room markers mean
+  const params = new URLSearchParams({
+    action: "TEMPLATE",
+    text: `${item.label.replace(/'/g, "")} ${shul.short_name}`,
+    dates: `${calendarStamp(start)}/${calendarStamp(end)}`,
+    ctz: "America/New_York",
+    location: `${data.name}, ${data.address}`,
+    details: details.join("\n"),
+  });
+  return `https://calendar.google.com/calendar/render?${params}`;
+}
+
+// "6:25, 7:00, 7:30 am" -> the same text, with each time a link to add it to Google Calendar.
+function timesWithLinks(dateIso, item, shul, data) {
+  const dd = el("dd", item.bold ? "bold" : null);
+  let shown = 0;
+  for (const match of item.time.matchAll(/(\d{1,2}):(\d{2})[*♦]*/g)) {
+    dd.append(item.time.slice(shown, match.index));
+    const suffix = item.time.slice(match.index).match(/\b(am|pm)\b/i)?.[1].toLowerCase();
+    const hour = to24Hour(Number(match[1]), item.label, suffix);
+    const timeLink = link(calendarLink(dateIso, hour, Number(match[2]), item, match[0], shul, data),
+      match[0], "time-link");
+    timeLink.target = "_blank";
+    timeLink.rel = "noopener";
+    timeLink.title = "Add to Google Calendar";
+    dd.append(timeLink);
+    shown = match.index + match[0].length;
+  }
+  dd.append(item.time.slice(shown));
+  return dd;
+}
+
+function renderShulTimes(day, showName, shul, data) {
   const block = el("div", "shul-block");
   if (showName) {
     block.append(el("h3", "shul-name", shul.name));
@@ -89,7 +147,7 @@ function renderShulTimes(day, showName, shul) {
   for (const item of day.items) {
     const bold = item.bold ? " bold" : "";
     if (item.time) {
-      list.append(el("dt", bold.trim(), item.label), el("dd", bold.trim(), item.time));
+      list.append(el("dt", bold.trim(), item.label), timesWithLinks(day.date, item, shul, data));
     } else {
       list.append(el("dd", "note" + bold, item.label));
     }
@@ -129,7 +187,7 @@ function renderDay(dateIso, isToday) {
 
   for (const entry of showing) {
     if (entry.day) {
-      section.append(renderShulTimes(entry.day, showing.length > 1, entry.shul));
+      section.append(renderShulTimes(entry.day, showing.length > 1, entry.shul, loaded[entry.shul.id]));
     } else if (showing.length > 1) {
       const block = el("div", "shul-block");
       block.append(el("h3", "shul-name", entry.shul.name),
