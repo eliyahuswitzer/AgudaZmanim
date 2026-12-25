@@ -39,9 +39,10 @@ LABELS = {
     "Kab Shab": "Kabbalas Shabbos",
 }
 TIME = r"\d{1,2}:\d{2}"
-# "1:30*", "6:20***(thru 9/25)", "7:20**(begins 9/22)"
-FOOTER_TIME = re.compile(rf"({TIME}[*♦]*)\s*(?:\((thru|begins)\s+(\d{{1,2}})/(\d{{1,2}})\))?")
-FOOTER_LINE = re.compile(r"^(.*?)\s*(Mincha|Ma'ariv|Ma’ariv)\s+Times\s*\(in addition to above\)\s*:\s*(.*)$",
+# "1:30*", "6:20***(thru 9/25)", "7:20**(begins 9/22)", "4:00***(not on 12/20)"
+FOOTER_TIME = re.compile(rf"({TIME}[*♦]*)\s*(?:\((thru|begins|not on)\s+(\d{{1,2}})/(\d{{1,2}})\))?")
+# Some months say "Mincha Times (in addition to above)", others just "Mincha (in addition to above)".
+FOOTER_LINE = re.compile(r"^(.*?)\s*(Mincha|Ma'ariv|Ma’ariv)(?:\s+Times)?\s*\(in addition to above\)\s*:\s*(.*)$",
                          re.IGNORECASE)
 WEEKDAY_WORDS = {"sun": 6, "sunday": 6, "mon": 0, "monday": 0, "tues": 1, "tuesday": 1,
                  "wed": 2, "wednesday": 2, "thurs": 3, "thursday": 3, "fri": 4, "friday": 4,
@@ -100,14 +101,15 @@ def apply_footer(day, day_date, rules):
     for item in day["items"]:
         if "below" not in item["time"]:
             continue
-        item["time"] = re.sub(r"\s*&\s*below\s*", "", item["time"]).strip().rstrip(",")
+        item["time"] = re.sub(r"\s*&?\s*below\s*", "", item["time"]).strip().rstrip(",")
         extra = []
         for rule in rules:
             if rule["label"] != item["label"] or day_date.weekday() not in rule["days"]:
                 continue
             for time_text, limit in rule["times"]:
                 if limit and ((limit[0] == "thru" and day_date > limit[1])
-                              or (limit[0] == "begins" and day_date < limit[1])):
+                              or (limit[0] == "begins" and day_date < limit[1])
+                              or (limit[0] == "not on" and day_date == limit[1])):
                     continue
                 extra.append(time_text)
         if extra:
