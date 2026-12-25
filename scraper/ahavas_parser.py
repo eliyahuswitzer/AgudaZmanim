@@ -39,9 +39,10 @@ LABELS = {
     "Kab Shab": "Kabbalas Shabbos",
 }
 TIME = r"\d{1,2}:\d{2}"
-# "1:30*", "6:20***(thru 9/25)", "7:20**(begins 9/22)"
-FOOTER_TIME = re.compile(rf"({TIME}[*♦]*)\s*(?:\((thru|begins)\s+(\d{{1,2}})/(\d{{1,2}})\))?")
-FOOTER_LINE = re.compile(r"^(.*?)\s*(Mincha|Ma'ariv|Ma’ariv)\s+Times\s*\(in addition to above\)\s*:\s*(.*)$",
+# "1:30*", "6:20***(thru 9/25)", "7:20**(begins 9/22)", "4:00***(not on 12/20)"
+FOOTER_TIME = re.compile(rf"({TIME}[*♦]*)\s*(?:\((thru|begins|not on)\s+(\d{{1,2}})/(\d{{1,2}})\))?")
+# Some months say "Mincha Times (in addition to above)", others just "Mincha (in addition to above)".
+FOOTER_LINE = re.compile(r"^(.*?)\s*(Mincha|Ma'ariv|Ma’ariv)(?:\s+Times)?\s*\(in addition to above\)\s*:\s*(.*)$",
                          re.IGNORECASE)
 WEEKDAY_WORDS = {"sun": 6, "sunday": 6, "mon": 0, "monday": 0, "tues": 1, "tuesday": 1,
                  "wed": 2, "wednesday": 2, "thurs": 3, "thursday": 3, "fri": 4, "friday": 4,
@@ -100,14 +101,15 @@ def apply_footer(day, day_date, rules):
     for item in day["items"]:
         if "below" not in item["time"]:
             continue
-        item["time"] = re.sub(r"\s*&\s*below\s*", "", item["time"]).strip().rstrip(",")
+        item["time"] = re.sub(r"\s*&?\s*below\s*", "", item["time"]).strip().rstrip(",")
         extra = []
         for rule in rules:
             if rule["label"] != item["label"] or day_date.weekday() not in rule["days"]:
                 continue
             for time_text, limit in rule["times"]:
                 if limit and ((limit[0] == "thru" and day_date > limit[1])
-                              or (limit[0] == "begins" and day_date < limit[1])):
+                              or (limit[0] == "begins" and day_date < limit[1])
+                              or (limit[0] == "not on" and day_date == limit[1])):
                     continue
                 extra.append(time_text)
         if extra:
@@ -139,6 +141,31 @@ def first_cell_date(day_number, column, month, year):
         if (candidate.weekday() + 1) % 7 == column:
             return candidate
     raise ParseError(f"Could not date the first cell (day {day_number}, column {column})")
+
+
+def match_day_cells(candidates, columns, month, year):
+    """
+    Picks the real day numbers out of the bold numbers in the grid, and dates them.
+
+    Day cells are consecutive, so each one must show the next date's number in that
+    date's column. Any other bold number is part of a cell's text (the fast of
+    "10 Teves", for example) and is skipped. If a real day number is missing, nothing
+    after it can match, so the month comes up short and that is reported.
+    """
+    first = candidates[0]
+    next_date = first_cell_date(int(first["text"]), column_of(first, columns), month, year)
+    cells, skipped = [], []
+    for word in candidates:
+        if int(word["text"]) == next_date.day and column_of(word, columns) == (next_date.weekday() + 1) % 7:
+            cells.append((next_date, word))
+            next_date += timedelta(days=1)
+        else:
+            skipped.append(word["text"])
+
+    month_end = date(year + month // 12, month % 12 + 1, 1) - timedelta(days=1)
+    if next_date <= month_end:
+        raise ParseError(f"No day cell found for {next_date} (other bold numbers: {', '.join(skipped) or 'none'})")
+    return cells
 
 
 def grid_columns(page):
@@ -175,15 +202,17 @@ def parse_pdf(path):
         words = page.extract_words(extra_attrs=["fontname", "size"], keep_blank_chars=False)
         # Each day cell is anchored by its civil date: a bold Times number from 1 to 31
         # sitting in a calendar column. (The year in the title is bold Times too, but
-        # is out of that range.)
-        anchors = sorted((w for w in words
-                          if "TimesNewRomanPS-Bold" in w["fontname"] and w["text"].isdigit()
-                          and 1 <= int(w["text"]) <= 31
-                          and columns[0] - 2 <= w["x0"] < columns[-1]
-                          and w["top"] < grid_bottom),
-                         key=lambda w: (w["top"], w["x0"]))
-        if not anchors:
+        # is out of that range.) match_day_cells drops any that aren't really dates.
+        candidates = sorted((w for w in words
+                             if "TimesNewRomanPS-Bold" in w["fontname"] and w["text"].isdigit()
+                             and 1 <= int(w["text"]) <= 31
+                             and columns[0] - 2 <= w["x0"] < columns[-1]
+                             and w["top"] < grid_bottom),
+                            key=lambda w: (w["top"], w["x0"]))
+        if not candidates:
             raise ParseError("No day numbers found")
+        cells = match_day_cells(candidates, columns, month, year)
+        anchors = [word for _, word in cells]
 
         # The room-marker legend sits in the information block, left of the first
         # week's day cells and above the first full week row.
@@ -201,10 +230,8 @@ def parse_pdf(path):
                       if LEGEND_LINE.search(line) or "davening locations" in line.lower()), None)
         legend = legend_block[start:] if start is not None else []
 
-        first_date = first_cell_date(int(anchors[0]["text"]), column_of(anchors[0], columns), month, year)
-
         days = []
-        for index, anchor in enumerate(anchors):
+        for index, (day_date, anchor) in enumerate(cells):
             column = column_of(anchor, columns)
             left, right = columns[column], columns[column + 1]
             # The cell runs down to the next day in the same column.
@@ -223,12 +250,6 @@ def parse_pdf(path):
             # Daf yomi and similar sit under the date in Times; keep them as a note.
             extras = [w for w in in_cell
                       if w["top"] >= anchor["top"] + 4 and "TimesNewRoman" in w["fontname"]]
-
-            # Cells are consecutive days, so counting from the first one also
-            # checks that no cell was missed: the printed number must still match.
-            day_date = first_date + timedelta(days=index)
-            if day_date.day != int(anchor["text"]) or (day_date.weekday() + 1) % 7 != column:
-                raise ParseError(f"Day cell {anchor['text']} doesn't line up with {day_date}")
 
             day = {
                 "date": day_date.isoformat(),
