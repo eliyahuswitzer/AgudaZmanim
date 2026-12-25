@@ -16,8 +16,10 @@ import json
 import re
 import sys
 import tempfile
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import unquote, urljoin
 from urllib.request import Request, urlopen
 
@@ -84,9 +86,21 @@ HEADERS = {
 }
 
 
+# Seconds to wait before each retry when a site is briefly too busy to answer.
+RETRY_WAITS = (30, 60, 120)
+RETRY_CODES = {429, 500, 502, 503, 504}
+
+
 def fetch(url):
-    with urlopen(Request(url, headers=HEADERS), timeout=60) as response:
-        return response.read()
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with urlopen(Request(url, headers=HEADERS), timeout=60) as response:
+                return response.read()
+        except HTTPError as error:
+            if wait is None or error.code not in RETRY_CODES:
+                raise
+            print(f"  site answered {error.code}, trying again in {wait} seconds")
+            time.sleep(wait)
 
 
 def find_calendar_links(shul):
